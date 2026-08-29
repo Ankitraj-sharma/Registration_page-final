@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net\\PRACTICAL-4(registration form)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19850F4A-CE82-43B4-B3A5-9E9FCBFB86F0}|PRACTICAL-4(registration form).csproj|d:\\.net\\practical-4(registration form)\\registrationform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19850F4A-CE82-43B4-B3A5-9E9FCBFB86F0}|PRACTICAL-4(registration form).csproj|solutionrelative:registrationform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19850F4A-CE82-43B4-B3A5-9E9FCBFB86F0}|PRACTICAL-4(registration form).csproj|D:\\.net\\PRACTICAL-4(registration form)\\registrationform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{19850F4A-CE82-43B4-B3A5-9E9FCBFB86F0}|PRACTICAL-4(registration form).csproj|solutionrelative:registrationform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19850F4A-CE82-43B4-B3A5-9E9FCBFB86F0}|PRACTICAL-4(registration form).csproj|D:\\.net\\PRACTICAL-4(registration form)\\registrationform.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19850F4A-CE82-43B4-B3A5-9E9FCBFB86F0}|PRACTICAL-4(registration form).csproj|solutionrelative:registrationform.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19850F4A-CE82-43B4-B3A5-9E9FCBFB86F0}|PRACTICAL-4(registration form).csproj|D:\\.net\\PRACTICAL-4(registration form)\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{19850F4A-CE82-43B4-B3A5-9E9FCBFB86F0}|PRACTICAL-4(registration form).csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "registrationform.aspx.designer.cs",
+              "DocumentMoniker": "D:\\.net\\PRACTICAL-4(registration form)\\registrationform.aspx.designer.cs",
+              "RelativeDocumentMoniker": "registrationform.aspx.designer.cs",
+              "ToolTip": "D:\\.net\\PRACTICAL-4(registration form)\\registrationform.aspx.designer.cs",
+              "RelativeToolTip": "registrationform.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T07:53:00.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\.net\\PRACTICAL-4(registration form)\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "D:\\.net\\PRACTICAL-4(registration form)\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-08-11T07:55:29.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "registrationform.aspx.cs",
+              "DocumentMoniker": "D:\\.net\\PRACTICAL-4(registration form)\\registrationform.aspx.cs",
+              "RelativeDocumentMoniker": "registrationform.aspx.cs",
+              "ToolTip": "D:\\.net\\PRACTICAL-4(registration form)\\registrationform.aspx.cs",
+              "RelativeToolTip": "registrationform.aspx.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T07:52:37.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "registrationform.aspx",
+              "DocumentMoniker": "D:\\.net\\PRACTICAL-4(registration form)\\registrationform.aspx",
+              "RelativeDocumentMoniker": "registrationform.aspx",
+              "ToolTip": "D:\\.net\\PRACTICAL-4(registration form)\\registrationform.aspx",
+              "RelativeToolTip": "registrationform.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-11T07:52:27.542Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
